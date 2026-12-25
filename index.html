@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#170d25">
+  <meta name="description" content="Uma surpresa de Natal feita com carinho.">
+  <title>Feliz Natal, meu amor! 💜</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <div class="snow-layer" aria-hidden="true"></div>
+  <div class="ambient-glow ambient-glow--left" aria-hidden="true"></div>
+  <div class="ambient-glow ambient-glow--right" aria-hidden="true"></div>
+
+  <button class="music-button" id="music-toggle" type="button" aria-pressed="false">
+    <span class="music-button__icon" aria-hidden="true">♫</span>
+    <span id="music-label">Tocar nossa musiquinha</span>
+  </button>
+  <audio id="christmas-music" src="assets/musicas/snowman.mp3" loop preload="none"></audio>
+
+  <main class="site-shell">
+    <header class="top-label">
+      <span>✦</span>
+      <span>UMA PEQUENA MAGIA DE NATAL</span>
+      <span>✦</span>
+    </header>
+
+    <section class="welcome-card" id="welcome" aria-labelledby="main-title">
+      <span class="decor decor--top-left" aria-hidden="true">✧</span>
+      <span class="decor decor--top-right" aria-hidden="true">♡</span>
+
+      <div class="kuromi-wrap">
+        <span class="spark spark--one" aria-hidden="true">✦</span>
+        <img class="kuromi-image" src="assets/imagens/kuromi-natal.png" alt="Kuromi em sua versão natalina">
+        <span class="spark spark--two" aria-hidden="true">✧</span>
+      </div>
+
+      <p class="eyebrow">PARA ALGUÉM MUITO ESPECIAL</p>
+      <h1 id="main-title">Feliz Natal,<br><em>meu amor!</em></h1>
+      <p class="welcome-text">
+        A Kuromi trouxe uma surpresa só para você.
+        Prepare o coração e venha descobrir o que está escondido aqui...
+      </p>
+
+      <button class="primary-button" id="open-gift" type="button">
+        <span aria-hidden="true">♡</span>
+        Abrir meu presente
+        <span aria-hidden="true">♡</span>
+      </button>
+      <p class="small-note">feito com carinho, especialmente para você</p>
+      <span class="bottom-ornament" aria-hidden="true">✧</span>
+    </section>
+
+    <section class="surprise-section" id="surprise" hidden aria-labelledby="surprise-title">
+      <p class="eyebrow">UMA SURPRESA SÓ NOSSA</p>
+      <h2 id="surprise-title">Você é meu presente favorito.</h2>
+      <p class="surprise-intro">
+        E aqui está um pedacinho do que eu mais gosto: ter você na minha vida.
+      </p>
+
+      <div class="gift-wrap">
+        <img class="gift-image" src="assets/imagens/presente.png" alt="Um presente de Natal roxo">
+        <span class="gift-sparkles" aria-hidden="true">✦　♡　✧　♡　✦</span>
+      </div>
+
+      <div class="collage-heading">
+        <span>♡</span>
+        <p>meus pedacinhos favoritos de felicidade</p>
+        <span>♡</span>
+      </div>
+
+      <div class="photo-collage" aria-label="Colagem com quatro fotos especiais">
+        <figure class="polaroid polaroid--one">
+          <div class="photo-frame">
+            <img src="assets/imagens/seu-menino.jpg" alt="Foto do meu menino">
+          </div>
+          <figcaption>seu menino ♡</figcaption>
+        </figure>
+
+        <figure class="polaroid polaroid--two">
+          <div class="photo-frame">
+            <img src="assets/imagens/meu-menino.jpg" alt="Foto do seu menino">
+          </div>
+          <figcaption>meu menino ♡</figcaption>
+        </figure>
+
+        <figure class="polaroid polaroid--three">
+          <div class="photo-frame">
+            <img src="assets/imagens/seu-cachorrinho.jpg" alt="Foto do cachorrinho">
+          </div>
+          <figcaption>seu cachorrinho ♡</figcaption>
+        </figure>
+
+        <figure class="polaroid polaroid--four">
+          <div class="photo-frame">
+            <img src="assets/imagens/meu-gatinho.jpg" alt="Foto do gatinho">
+          </div>
+          <figcaption>meu gatinho ♡</figcaption>
+        </figure>
+      </div>
+
+      <p class="photo-caption">
+        Quatro fotinhas, dois corações e tantas histórias pela frente.
+        Meu lugar favorito continua sendo ao seu lado. 💜
+      </p>
+
+      <article class="love-letter">
+        <span class="letter-ornament" aria-hidden="true">✧ ✦ ✧</span>
+        <p>
+          🎄 Feliz Natal, meu amor! 💜
+
+          Eu queria conseguir colocar em uma caixinha todos os sentimentos bons que você me faz sentir, embrulhar com um laço bem bonito e entregar para você neste Natal.
+          Mas como isso ainda não é possível, resolvi preparar uma pequena surpresa com a ajuda da Kuromi.
+        </p>
+        <p>
+          Quero que você saiba que ter você na minha vida é uma das coisas mais especiais que me aconteceram. Amo nossas conversas, nossas brincadeiras, nossas conversas serias, 
+          nossas partidas e até aqueles momentos bobos que acabam se tornando lembranças preciosas.
+        </p>
+        <p>
+          Espero que a gente ainda tenha muitos jogos para zerar, sonhos para
+          realizar e capítulos para escrever juntinhos.
+        </p>
+        <p class="signature">Feliz Natal, meu amor. Eu te amo! ♡</p>
+      </article>
+
+      <button class="secondary-button" id="back-to-start" type="button">Voltar ao começo ↑</button>
+    </section>
+
+    <footer class="site-footer">feito com ♡ e um pouquinho de magia</footer>
+  </main>
+</body>
+</html>
